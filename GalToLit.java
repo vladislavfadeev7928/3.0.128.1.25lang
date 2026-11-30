@@ -10,6 +10,7 @@ public static void main(String[] args) {
  // начать с 10 галлонов
  // преобразование в литры
   double gallons;
+  // Изменения
   double liters;
   gallons = 10;
   liters = gallons * 3.7854;
